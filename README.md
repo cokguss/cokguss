@@ -93,19 +93,18 @@
 
 <br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cokguss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cokguss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=cokguss&show_icons=true&count_private=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=a855f7&icon_color=22d3ee" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cokguss&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cokguss&theme=react-dark&hide_border=true&bg_color=0D1117&color=22d3ee&line=a855f7&point=ec4899&area=true" alt="Contribution Graph" width="95%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=cokguss&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" />
+  <img src="https://github-contributor-stats.vercel.app/api?username=cokguss&limit=5&theme=radical&hide_border=true&combine_all_yearly_contributions=true" alt="Contributor Stats" />
 </p>
 
 <br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
@@ -119,5 +118,3 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:22d3ee,100:ec4899&height=80&section=footer" width="100%" />
 </div>
-
-<!-- profile readme -->
