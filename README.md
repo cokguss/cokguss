@@ -96,15 +96,16 @@
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cokguss&show_icons=true&count_private=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=a855f7&icon_color=22d3ee" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=cokguss&show_icons=true&count_private=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=a855f7&icon_color=22d3ee" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=cokguss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=a855f7" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=cokguss&theme=radical&hide_border=true&background=0D1117&ring=a855f7&fire=ec4899&currStreakLabel=22d3ee" alt="GitHub Streak" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=cokguss&theme=react-dark&hide_border=true&bg_color=0D1117&color=22d3ee&line=a855f7&point=ec4899&area=true" alt="Contribution Graph" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=cokguss&limit=5&theme=radical&hide_border=true&combine_all_yearly_contributions=true" alt="Contributor Stats" />
 </p>
 
 <br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
