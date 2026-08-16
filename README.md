@@ -88,6 +88,13 @@
         <img src="https://img.shields.io/badge/⭐_Repo-cokguss%2Fnoisyaio-a855f7?style=for-the-badge&logo=github" alt="noisyaio"/>
       </a>
     </td>
+    <td width="50%" align="center">
+      <h3>🌌 Noisy Uploader</h3>
+      <p>Image-to-link uploader bertema dark-tech neon — drag & drop, tautan permanen, loading intro glitch, click sound, dan serverless proxy yang menyembunyikan API key.</p>
+      <a href="https://github.com/cokguss/noisyuploader">
+        <img src="https://img.shields.io/badge/⭐_Repo-cokguss%2Fnoisyuploader-22d3ee?style=for-the-badge&logo=github" alt="noisyuploader"/>
+      </a>
+    </td>
   </tr>
 </table>
 
