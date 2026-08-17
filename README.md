@@ -96,6 +96,15 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" width="100%" align="center">
+      <h3>🔍 Noisy Uspcaler</h3>
+      <p>AI image upscaler — perbesar resolusi gambar hingga 4x dengan rekonstruksi detail, dua engine (Live3D + Swiftspeed) & fallback otomatis, UI dark-tech aksen acid lime, bilingual ID/EN, dan slider pembanding sebelum/sesudah.</p>
+      <a href="https://github.com/cokguss/noisyupscaler">
+        <img src="https://img.shields.io/badge/⭐_Repo-cokguss%2Fnoisyupscaler-84cc16?style=for-the-badge&logo=github" alt="noisyupscaler"/>
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
