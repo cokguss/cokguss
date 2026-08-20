@@ -97,11 +97,18 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center">
-      <h3>🔍 Noisy Uspcaler</h3>
+    <td width="50%" align="center">
+      <h3>🔍 Noisy Upscaler</h3>
       <p>AI image upscaler — perbesar resolusi gambar hingga 4x dengan rekonstruksi detail, dua engine (Live3D + Swiftspeed) & fallback otomatis, UI dark-tech aksen acid lime, bilingual ID/EN, dan slider pembanding sebelum/sesudah.</p>
       <a href="https://github.com/cokguss/noisyupscaler">
         <img src="https://img.shields.io/badge/⭐_Repo-cokguss%2Fnoisyupscaler-84cc16?style=for-the-badge&logo=github" alt="noisyupscaler"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <h3>🚀 Noisy Deploy</h3>
+      <p>Deploy website statis ke GitHub Pages langsung dari browser — buildless vanilla JS, drag & drop file, backend Supabase (akun, kuota, plan premium), deteksi proyek frontend yang belum di-build, dan panel admin lengkap. Live di noisydeployment.devs.surf.</p>
+      <a href="https://github.com/cokguss/noisydeployment">
+        <img src="https://img.shields.io/badge/⭐_Repo-cokguss%2Fnoisydeployment-f59e0b?style=for-the-badge&logo=github" alt="noisydeployment"/>
       </a>
     </td>
   </tr>
